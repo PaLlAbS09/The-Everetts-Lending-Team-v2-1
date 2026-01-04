@@ -19,4 +19,22 @@ This project represents a professional lending platform designed to help users f
 - Lead capture newsletter & contact form  
 - Modern finance & lending themed UI  
 
-## 📁 Project Structure
+## 📌 Website Sections
+- Header with Navigation  
+- Hero Section with Lead Form  
+- About Our Team  
+- Loan Products  
+- Call-to-Action Buttons  
+- Footer with Legal & Privacy Links  
+
+## 🎨 Design Reference
+Based on the provided **Everetts Lending Team Figma Website Design**.
+
+## 📄 License
+This project is created for educational and portfolio purposes only.
+
+---
+
+### 👨‍💻 Author
+**Pallab Sarkar**
+
